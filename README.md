@@ -2,7 +2,7 @@
 * **Creation date**: December 24, 2023
 * **Context**: Bachelor's Degree Project
 * **Team Size**: 4
-* **My Role**: Lead Programmer: Gameplay, Backend & Networking
+* **My Role**: Lead Programmer
 
 ## Overview
 Asymmetric 2-player browser game made with [Phaser](https://phaser.io/download), where one player pretends to be an NPC and the other has to find and shoot them. 
